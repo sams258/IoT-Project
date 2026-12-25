@@ -4,9 +4,8 @@ import time
 import network
 import urequests
 
-# WiFi credentials
-SSID = 'iPhone 11'
-PASSWORD = '12345679'
+# WiFi credentials (see secrets.example.py)
+from secrets import SSID, PASSWORD
 
 # Backend URL
 backend_url = 'http://172.20.10.8/api/sensor-data'
